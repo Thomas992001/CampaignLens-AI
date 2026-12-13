@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Preserve the exact bytes from the submitted model checksum manifest.
+code/weights.sha256 -text
+*.png binary
+*.jpg binary
+*.onnx binary
