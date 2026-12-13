@@ -1,0 +1,38 @@
+<svg width="880" height="306" viewBox="0 0 880 306" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">How one correction shifts the $125 coffee campaign</title>
+  <desc id="desc">June 10 assigns $65 to ad 02 and $35 to ad 03. June 11 assigns $80 to ad 01 and $20 to ad 03. Both days leave $25 available because of the $100 shared cap.</desc>
+  <rect width="880" height="306" rx="16" fill="#102a35"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#f3f8f6">
+    <text font-size="13" font-weight="700" letter-spacing="2" x="32" y="34" fill="#88ddd4">JUNIPER COFFEE  /  PLANNING EXAMPLE</text>
+    <text font-size="25" font-weight="600" x="31" y="73">One correction changes which ad earns the budget</text>
+    <g font-size="16" font-weight="600">
+      <text x="32" y="138">June 10</text>
+      <text x="32" y="207">June 11</text>
+    </g>
+    <g font-size="13" fill="#c1d3da">
+      <text x="32" y="159">12% refunds</text><text x="32" y="228">8% refunds</text>
+    </g>
+    <g>
+      <rect x="148" y="116" width="364" height="50" rx="5" fill="#7cddd1"/>
+      <rect x="512" y="116" width="196" height="50" rx="5" fill="#afc6ff"/>
+      <rect x="708" y="116" width="140" height="50" rx="5" fill="#2e4a56"/>
+      <rect x="148" y="185" width="448" height="50" rx="5" fill="#f6cd7e"/>
+      <rect x="596" y="185" width="112" height="50" rx="5" fill="#afc6ff"/>
+      <rect x="708" y="185" width="140" height="50" rx="5" fill="#2e4a56"/>
+    </g>
+    <g font-size="15" font-weight="700" text-anchor="middle" fill="#102a35">
+      <text x="330" y="147">Ad 02 · $65</text>
+      <text x="610" y="147">Ad 03 · $35</text>
+      <text x="372" y="216">Ad 01 · $80</text>
+      <text x="652" y="216">Ad 03 · $20</text>
+      <g fill="#f7fbfa">
+        <text x="778" y="147">$25 left</text>
+        <text x="778" y="216">$25 left</text>
+      </g>
+    </g>
+    <path d="M708 97V251" stroke="#ecf6f4" stroke-dasharray="3 4" stroke-width="1.5"/>
+    <path d="M32 254H848" stroke="#37515b"/>
+    <text x="32" y="282" font-size="14" fill="#c1d3da">Ad 01 must clear a 10% refund limit.</text>
+    <text x="848" y="282" text-anchor="end" font-size="14" font-weight="600" fill="#eef7fa">$100 shared cap   /   $125 available</text>
+  </g>
+</svg>
